@@ -1,0 +1,25 @@
+current_env: prod
+
+
+
+local:
+  integrator:
+    api_str: "/api"
+    project_name: "integrator_local"
+    docs_url: "/docs"
+    openapi_url: "/aplication.json"
+    redoc_url: "/redoc"
+qa:
+  integrator:
+    api_str: "/api"
+    project_name: "integrator_qa"
+    docs_url: null
+    openapi_url: null
+    redoc_url: null
+prod:
+  integrator:
+    api_str: "/api"
+    project_name: "integrator_prod"
+    docs_url: null
+    openapi_url: null
+    redoc_url: null
