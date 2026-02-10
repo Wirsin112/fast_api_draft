@@ -1,0 +1,53 @@
+python uv 
+install
+pip install uv
+
+run script
+uv run main.py
+
+run script - wybierz wersje
+uv run --python 3.9.21 main.py
+
+
+startuje package 
+uv init
+
+dodanie paczki i versjia
+uv add requests==2.23
+
+Zmiana wersji pythona po prostu downgrade
+
+uv lock  manualnie lock file robi
+uv sync też generuje uv lock
+
+
+
+uv add fastapi
+
+
+uvicorn --host=0.0.0.0 --port=6231 app.integrator:app --reload
+
+
+
+https://github.com/Wirsin112/fast_api_draft.git
+envy
+uv python-dotenv
+
+autoryzacja i autentykacja
+fastapi-users[sqlalchemy]
+
+handle images???
+uv add imagekitio
+
+start api
+uv add uvicorn[standard]
+
+baza danych
+uv add aiosqlite
+
+Co do enwów czy robić
+.env czy robić tak jak zawsze robiłem 
+
+uv add pydantic
+
+uv add pyyaml
